@@ -21,6 +21,9 @@ This is the current data from the gameSettings.xml file it will change when the 
 1. Selecting one of those folders will populate the list on the right with the mods it contains.
 1. Double clicking a folder on the left will launch the game and set the folder as the "Current Override" mod folder to use.
 
+## Update Character Name
+Here you can update your character name so you can change it for the game you want to load. Simply click the "Change Name" button then type in the name you wish to use and click "OK" before launching the game.
+
 ## Update Savegame Money
 Need to update your in-game money. Simply select the savegame from the dropdown list type in the amount and click the **Set** button.
 
