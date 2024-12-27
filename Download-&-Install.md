@@ -9,7 +9,7 @@ Then click "Source code (zip)" and the donwload should start
 Once the download has completed you need to unzip the "Source Code.zip" file. 
 Then enter the FS-Mod-Folder-Manager folder and run the setup.msi file, follow the instructions to install the application.<br>It will put a shortcut on the desktop and one in the Windows Start Menu.  
 <img width="185" alt="Setup.msi" src="https://github.com/DangerousDick/FS-Mod-Folder-Manager/wiki/images/setup_msi.png">  
-**Note:** If you need an app to unzip the file [Download 7Zip](https://https://www.7-zip.org/) which is free to use.
+**Note:** If you need an app to unzip the file I recommend you [Download 7Zip](https://7-zip.org/) which is free to use.
 
 ## Update the Application
 First uninstall the current version then follow the installation instructions above.
