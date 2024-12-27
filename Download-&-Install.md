@@ -6,9 +6,9 @@ Then click "Source code (zip)" and the donwload should start
 <img width="185" alt="SourceZip" src="https://github.com/DangerousDick/FS-Mod-Folder-Manager/wiki/images/SourceZip.png">  
 
 ## Install the Application
-Once the download has completed you need to unzip the Setup.msi file (right click the FsModsManager-1.7.1.zip and select "Extract All").  
-I use 7-Zip which is a free to use archive manager.  
-Then install it as you would any other application on Windows by Double clicking the setup.msi file and following the instructions  
+Once the download has completed you need to unzip the "Source Code.zip" file. 
+Then enter the FS-Mod-Folder-Manager folder and run the setup.msi file, follow the instructions to install the application.<br>It will put a shortcut on the desktop and one in the Windows Start Menu.  
+**Note:** If you need an app to unzip the file [Download 7Zip](https://https://www.7-zip.org/) which is free to use.
 
 ## Update the Application
 First uninstall the current version then follow the installation instructions above.
