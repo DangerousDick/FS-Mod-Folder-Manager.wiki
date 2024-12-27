@@ -1,20 +1,20 @@
 # Create New Mods Folder
 
 If, like me, you have a lot of favorites mods and keep them in folders such as one for buildings, another for vehicles etc... then creating a mods folder can be a pain and take time. So I have added a menu option to make creating a new mods folder easier.
-<br>(**Please note:** I cannot add hooks to the Modub so you must store your favorite mods on your PC)
+<br>(**Please note:** I cannot add hooks to the Modub so you must store your favourite mods on your PC)
  
 Under the "mods Files" menu click "Create New Mods Folder"
 
-![fs22_create_new_folder_menu](https://github.com/DangerousDick/FsModsManager/assets/2580513/29619ab3-907a-4556-8615-8c3de769b762)
+![Create New Folder Menu](https://github.com/DangerousDick/FS-Mod-Folder-Manager/wiki/images/create_new_folder_menu.png)
 
 The "Create New Mods Folder" dialog will open containing 3 lists and and some buttons to create your mods folder and list
  *  The first list contains the mod folders
  *  The second list contains the mod files in the selected mods folder
  *  The third list contains the mods files you have selected (initially empty) 
 
-<img width="573" alt="fs22_create_new_folder_dlg" src="https://github.com/DangerousDick/FsModsManager/assets/2580513/b380deef-268e-4e12-8aa0-1b31315b8e13">
+<img width="573" alt="Create New Menu Dialog" src="https://github.com/DangerousDick/FS-Mod-Folder-Manager/wiki/images/create_new_folder_menu_dlg.png">
 
-If like me your favorites folder(s) are in a different location then click the "Browse" button for the "Default Favorites" folder to set it to your favorites folder location. For example my favorites folders are located at c:\fs22favouriteMods
+If like me your favorites folder(s) are in a different location then click the "Browse" button for the "Default Favorites" folder to set it to your favorites folder location. For example my favorites folders are located at c:\fs25favouriteMods
  * The "Current Favorites" path is the location that populates the "Favorites Folders" list
  * The "Default Favorites" path is the location that is set as the "Current Favorites" path when the form initially loads.
  * The "Saved Lists Path" is where your saved lists are located.
