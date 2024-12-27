@@ -54,7 +54,7 @@ Launches the [create new mods folder](https://github.com/DangerousDick/FS-Mod-Fo
 # The Options Menu
 This menu allows you to set some options for the application.  
 These are checkable menu items, that is, a tick appears next to the menu item when checked.  
-![options_menu](https://github.com/DangerousDick/FsModsManager/assets/2580513/45cf40da-1949-461f-9d60-9db70ec0b8b5)
+![options_menu](https://github.com/DangerousDick/FS-Mod-Folder-Manager/wiki/images/options_menu.png)
 
 ## Mod Options
 ### Allow Double Click Folder to Launch
