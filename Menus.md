@@ -48,7 +48,7 @@ Opens the currently selected mod folder in the default file manager e.g. 'Window
 ## Launch Mod Hub
 Launches the default browser to open the "Mod Hub" website
 ## Create New Mods Folder
-Launches the [create new mods folder](https://github.com/DangerousDick/FsModsManager/wiki/Create-New-Mods-Folder) dialog allowing you to create a list locally stored mods and create a new folder 
+Launches the [create new mods folder](https://github.com/DangerousDick/FS-Mod-Folder-Manager/wiki/Create-New-Mods-Folder) dialog allowing you to create a list locally stored mods and create a new folder 
 
 
 # The Options Menu
