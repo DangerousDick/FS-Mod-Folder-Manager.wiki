@@ -6,7 +6,7 @@
 This helps to avoid mod conflicts from having multiple maps in your mod folder or mods you don't need for the game you are playing.
 It is especially useful if you play multiplayer games as you can install only the mods required for the server.
 
-<img width="380" alt="fs22_application" src="https://github.com/user-attachments/assets/51b8c4ca-21d6-40c7-9a27-6ae6f37cef12" />
+<img width="380" alt="Application image" src="https://github.com/DangerousDick/FS-Mod-Folder-Manager/wiki/images/fs22_application.png" />
 
 This application uses the sub-folders in the "Mod Folders Path" to store the mods you wish to use for the map you are playing.
 It updates the attributes in the modsDirectoryOverride tag in the gameSettings.xml file, located in the "Game Folder Path", to use the selected folder when the game is launched.
