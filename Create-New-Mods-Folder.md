@@ -12,7 +12,7 @@ The "Create New Mods Folder" dialog will open containing 3 lists and and some bu
  *  The second list contains the mod files in the selected mods folder
  *  The third list contains the mods files you have selected (initially empty) 
 
-<img width="573" alt="Create New Menu Dialog" src="https://github.com/DangerousDick/FS-Mod-Folder-Manager/wiki/images/create_new_folder_menu_dlg.png">
+<img width="573" alt="fs22_create_new_folder_dlg" src="https://github.com/DangerousDick/FS-Mod-Folder-Manager/wiki/images/create_new_folder_dlg.png">
 
 If like me your favorites folder(s) are in a different location then click the "Browse" button for the "Default Favorites" folder to set it to your favorites folder location. For example my favorites folders are located at c:\fs25favouriteMods
  * The "Current Favorites" path is the location that populates the "Favorites Folders" list
