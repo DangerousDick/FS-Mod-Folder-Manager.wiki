@@ -25,7 +25,8 @@ This is the current data from the gameSettings.xml file it will change when the 
 Here you can update your character name so you can change it for the game you want to load. Simply click the "Change Name" button then type in the name you wish to use and click "OK" before launching the game.
 
 ## Update Savegame Money
-Need to update your in-game money. Simply select the savegame from the dropdown list type in the amount and click the **Set** button.
+**Note: You must exit the game before changing the value**<br>
+Need to update your in-game money. Simply select the savegame you wish to update from the dropdown list, then type in the amount and click the "**Set**" button.
 
 ## Favourite Mods
 I have quite a few mods I really like but don't necessarily want to have in every game so I have also created a folder c:\fs25FavoriteMods which contains sub-folders containing those mods I like to use regularly, for example a folder called Tractors for tractor mods, another called EssentialScripts for those I use in every game such as the def pack and guidance steering. This helps me keep track of the mods I like and makes it easy to create a new mods folder using the menu "Mods Files" -> "[Create New Mods Folder](https://github.com/DangerousDick/FS-Mod-Folder-Manager/wiki/Create-New-Mods-Folder)". You can even create, save and load lists to help you manage your mods.
