@@ -1,7 +1,7 @@
 # Farming Simulator Mod Folder Manager
 
 ## Manage your mods by using separate directories for different maps
-(Works with FS19. FS22 and being updated to work with FS25)
+(Works with FS19, FS22 and FS25)
 
 This helps to avoid mod conflicts from having multiple maps in your mod folder or mods you don't need for the game you are playing.
 It is especially useful if you play multiplayer games as you can install only the mods required for the server.
