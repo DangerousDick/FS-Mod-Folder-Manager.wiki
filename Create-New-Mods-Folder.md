@@ -14,7 +14,8 @@ The "Create New Mods Folder" dialog will open containing 2 texts boxes for the f
 1. Set the copy folder path to the folder you wish to copy from by clicking the browse button.
 1. Go through the list and remove any mods you don't want to include by right clicking it and selecting remove.
 1. If there are any mods in a different folder, e.g. you have downloaded a new mod from the mod hub, right click it, select Add the navigate to the file(s) you want (filter is set for .zip files).
-1. IF you want to restart, right click and select Reset to reset the folder to use the content in the selected folder.
+1. If you want to restart, right click and select Reset to reset the folder to use the content in the selected folder.
 When your list is complete set the path in the New Folder text box by clicking the Browse button the click the Create New Folder Button.
+1. If you want to clear the list to start again right click and select Clear List.
  
 That's it, a simple way to create a mods folder with your favourite mods
