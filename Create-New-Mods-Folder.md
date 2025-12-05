@@ -8,7 +8,7 @@ Under the "mods Files" menu click "Create New Mods Folder"
 ![Create New Folder Menu](https://github.com/DangerousDick/FS-Mod-Folder-Manager/wiki/images/create_new_folder_menu.png)
 
 The "Create New Mods Folder" dialog will open containing 2 texts boxes for the folder paths and a lists for the mods to add to the new folder.
-<img width="566" height="669" alt="CeateNewModsFolder" src="https://github.com/user-attachments/assets/30ef9431-0a11-460e-8084-133897a3b736" />
+![Create New Mods Folder Dialog](https://github.com/user-attachments/assets/30ef9431-0a11-460e-8084-133897a3b736)
 
 1. Set the copy folder path to the folder you wish to copy from by clicking the browse button.
 1. Go through the list and remove any mods you don't want to include by right clicking it and selecting remove.
